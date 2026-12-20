@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="Remote VibeCoder — Keep coding with Claude Code from your phone">
+  <defs>
+    <clipPath id="card-light">
+      <rect width="1280" height="380" rx="28"/>
+    </clipPath>
+    <linearGradient id="vc-g-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="166" cy="190" r="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card-light)">
+    <!-- Base light background -->
+    <rect width="1280" height="380" fill="#f5f5f5"/>
+    <rect width="1280" height="380" fill="url(#glow-light)"/>
+
+    <!-- Right-side geometric panel: minimal diagonals + wireless prompt motif -->
+    <polygon points="1010,0 1280,0 1280,380 890,380" fill="#ebebeb"/>
+    <polygon points="1095,0 1280,0 1280,380 975,380" fill="#e2e2e2"/>
+    <polygon points="992,380 1112,0 1126,0 1006,380" fill="url(#vc-g-light)" opacity="0.95"/>
+    <polygon points="1038,380 1158,0 1164,0 1044,380" fill="#d4d4d4"/>
+    <polygon points="1084,380 1204,0 1212,0 1092,380" fill="#d8d8d8"/>
+
+    <!-- Minimal wireless / prompt arcs watermark -->
+    <g transform="translate(1078, 190)" fill="none" stroke-linecap="round">
+      <path d="M 38 -56 A 68 68 0 0 1 38 56" stroke="#d97706" stroke-width="5" opacity="0.18"/>
+      <path d="M 72 -96 A 118 118 0 0 1 72 96" stroke="#d97706" stroke-width="4.5" opacity="0.12"/>
+      <path d="M 106 -136 A 168 168 0 0 1 106 136" stroke="#1a1a1a" stroke-width="3.5" opacity="0.06"/>
+    </g>
+
+    <!-- App icon (client-src/public/favicon.svg) -->
+    <g transform="translate(68, 92) scale(0.1914)">
+      <rect x="20" y="20" width="984" height="984" rx="212" ry="212" fill="#1a1a1a" stroke="#d4d4d4" stroke-width="14"/>
+      <g fill="url(#vc-g-light)" stroke="none" transform="translate(0,1024) scale(0.1,-0.1)">
+        <path d="M2857 7172 c-158 -158 -287 -291 -287 -296 0 -4 395 -401 878 -881 l877 -873 -670 -669 c-369 -367 -765 -764 -880 -881 l-210 -212 285 -285 c157 -157 289 -285 295 -285 10 0 2335 2320 2335 2330 0 3 -525 530 -1168 1173 l-1167 1167 -288 -288z"/>
+        <path d="M6621 6936 l-194 -194 98 -108 c177 -196 303 -386 397 -597 136 -308 198 -597 198 -917 -2 -569 -203 -1082 -591 -1507 -54 -59 -99 -110 -99 -113 0 -3 88 -93 196 -200 l195 -195 97 101 c298 310 542 739 656 1156 143 521 139 1031 -10 1550 -92 321 -280 687 -481 938 -93 116 -243 280 -256 280 -7 0 -99 -87 -206 -194z"/>
+        <path d="M5821 6136 l-195 -195 75 -78 c93 -97 161 -200 211 -316 58 -133 79 -230 85 -392 4 -119 2 -156 -17 -245 -41 -198 -135 -378 -280 -533 l-70 -74 198 -198 197 -197 85 89 c117 123 200 244 275 398 96 196 133 322 161 537 52 410 -62 835 -316 1173 -71 93 -191 225 -206 225 -5 0 -97 -88 -203 -194z"/>
+      </g>
+      <g fill="#e5e5e5" stroke="none" transform="translate(0,1024) scale(0.1,-0.1)">
+        <path d="M4230 2840 l0 -280 890 0 890 0 0 280 0 280 -890 0 -890 0 0 -280z"/>
+      </g>
+    </g>
+
+    <!-- Wordmark & tagline -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <text x="292" y="158" font-size="62" font-weight="900" letter-spacing="-1.8" fill="#1a1a1a">Remote VibeCoder<tspan fill="#d97706">.</tspan></text>
+      <text x="294" y="212" font-size="26" font-weight="600" fill="#1a1a1a" opacity="0.92">Claude Code, right from your phone.</text>
+      <text x="294" y="248" font-size="19" font-weight="400" fill="#525252">Persistent tmux sessions, mobile-first toolbar, HTTPS out of the box.</text>
+
+      <!-- Pills -->
+      <g transform="translate(294, 284)">
+        <rect x="0" y="0" width="144" height="38" rx="19" fill="url(#vc-g-light)"/>
+        <text x="72" y="25" text-anchor="middle" font-size="15.5" font-weight="700" fill="#121212">Mobile-First</text>
+
+        <rect x="156" y="0" width="194" height="38" rx="19" fill="#ffffff" stroke="#d4d4d4" stroke-width="1.5"/>
+        <text x="253" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#1a1a1a">tmux + WebSocket</text>
+
+        <rect x="362" y="0" width="144" height="38" rx="19" fill="#ffffff" stroke="#d4d4d4" stroke-width="1.5"/>
+        <text x="434" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#1a1a1a">Self-Hosted</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1278" height="378" rx="27" fill="none" stroke="#dcdcdc" stroke-width="2"/>
+</svg>
